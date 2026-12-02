@@ -5,6 +5,16 @@ repo: surveillance-crem # The name of this repository
 sites:
   - name: CREM
     url: https://www.crem.fr
+  - name: Intranet Tutorat
+    url: https://www.tutorat.crem.fr
+  - name: Schéma
+    url: https://schema.crem.fr
+  - name: Dessin
+    url: https://dessin.crem.fr
+  - name: Sondage
+    url: https://sondage.crem.fr
+  - name: Boutique
+    url: https://boutique.crem.fr
   
 status-website:
   # Add your custom domain name, or remove the `cname` line if you don't have a domain
