@@ -1,7 +1,7 @@
 url: https://boutique.crem.fr
-status: up
-code: 200
-responseTime: 1433
-lastUpdated: 2026-12-05T23:29:59.143Z
+status: down
+code: 500
+responseTime: 29749
+lastUpdated: 2026-12-06T05:34:58.255Z
 startTime: 2026-12-02T06:21:26.043Z
 generator: Upptime <https://github.com/upptime/upptime>
