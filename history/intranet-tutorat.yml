@@ -1,7 +1,7 @@
 url: https://www.tutorat.crem.fr
-status: up
-code: 200
-responseTime: 1111
-lastUpdated: 2026-12-17T23:18:55.927Z
+status: down
+code: 503
+responseTime: 262
+lastUpdated: 2026-12-18T04:31:40.395Z
 startTime: 2026-12-02T06:21:04.788Z
 generator: Upptime <https://github.com/upptime/upptime>
