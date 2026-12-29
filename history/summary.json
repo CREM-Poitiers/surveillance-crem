@@ -29,13 +29,13 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.tutorat.crem.fr.ico",
     "slug": "intranet-tutorat",
     "status": "up",
-    "uptime": "96.32%",
-    "uptimeDay": "88.04%",
-    "uptimeWeek": "92.15%",
-    "uptimeMonth": "96.32%",
-    "uptimeYear": "96.32%",
+    "uptime": "96.34%",
+    "uptimeDay": "91.29%",
+    "uptimeWeek": "92.18%",
+    "uptimeMonth": "96.34%",
+    "uptimeYear": "96.34%",
     "time": 1051,
-    "timeDay": 828,
+    "timeDay": 794,
     "timeWeek": 945,
     "timeMonth": 1051,
     "timeYear": 1051,
@@ -54,7 +54,7 @@
       "2026-12-25": 138,
       "2026-12-26": 84,
       "2026-12-27": 30,
-      "2026-12-28": 170
+      "2026-12-28": 167
     }
   },
   {
@@ -63,13 +63,13 @@
     "icon": "https://icons.duckduckgo.com/ip3/schema.crem.fr.ico",
     "slug": "schema",
     "status": "up",
-    "uptime": "96.26%",
-    "uptimeDay": "88.11%",
-    "uptimeWeek": "92.18%",
-    "uptimeMonth": "96.26%",
-    "uptimeYear": "96.26%",
+    "uptime": "96.28%",
+    "uptimeDay": "91.33%",
+    "uptimeWeek": "92.21%",
+    "uptimeMonth": "96.28%",
+    "uptimeYear": "96.28%",
     "time": 560,
-    "timeDay": 499,
+    "timeDay": 524,
     "timeWeek": 523,
     "timeMonth": 560,
     "timeYear": 560,
@@ -88,7 +88,7 @@
       "2026-12-25": 136,
       "2026-12-26": 84,
       "2026-12-27": 29,
-      "2026-12-28": 170
+      "2026-12-28": 167
     }
   },
   {
@@ -97,13 +97,13 @@
     "icon": "https://icons.duckduckgo.com/ip3/dessin.crem.fr.ico",
     "slug": "dessin",
     "status": "up",
-    "uptime": "96.35%",
-    "uptimeDay": "88.17%",
-    "uptimeWeek": "92.22%",
-    "uptimeMonth": "96.35%",
-    "uptimeYear": "96.35%",
+    "uptime": "96.37%",
+    "uptimeDay": "91.37%",
+    "uptimeWeek": "92.25%",
+    "uptimeMonth": "96.37%",
+    "uptimeYear": "96.37%",
     "time": 514,
-    "timeDay": 486,
+    "timeDay": 507,
     "timeWeek": 503,
     "timeMonth": 514,
     "timeYear": 514,
@@ -122,7 +122,7 @@
       "2026-12-25": 135,
       "2026-12-26": 84,
       "2026-12-27": 29,
-      "2026-12-28": 169
+      "2026-12-28": 166
     }
   },
   {
@@ -131,13 +131,13 @@
     "icon": "https://icons.duckduckgo.com/ip3/sondage.crem.fr.ico",
     "slug": "sondage",
     "status": "up",
-    "uptime": "96.37%",
-    "uptimeDay": "88.24%",
-    "uptimeWeek": "92.26%",
-    "uptimeMonth": "96.37%",
-    "uptimeYear": "96.37%",
+    "uptime": "96.38%",
+    "uptimeDay": "91.41%",
+    "uptimeWeek": "92.28%",
+    "uptimeMonth": "96.38%",
+    "uptimeYear": "96.38%",
     "time": 884,
-    "timeDay": 688,
+    "timeDay": 701,
     "timeWeek": 851,
     "timeMonth": 884,
     "timeYear": 884,
@@ -156,7 +156,7 @@
       "2026-12-25": 135,
       "2026-12-26": 84,
       "2026-12-27": 28,
-      "2026-12-28": 168
+      "2026-12-28": 166
     }
   },
   {
@@ -165,13 +165,13 @@
     "icon": "https://icons.duckduckgo.com/ip3/boutique.crem.fr.ico",
     "slug": "boutique",
     "status": "up",
-    "uptime": "95.24%",
-    "uptimeDay": "88.25%",
-    "uptimeWeek": "91.66%",
-    "uptimeMonth": "95.24%",
-    "uptimeYear": "95.24%",
+    "uptime": "95.26%",
+    "uptimeDay": "91.39%",
+    "uptimeWeek": "91.68%",
+    "uptimeMonth": "95.26%",
+    "uptimeYear": "95.26%",
     "time": 2693,
-    "timeDay": 1055,
+    "timeDay": 1073,
     "timeWeek": 1913,
     "timeMonth": 2693,
     "timeYear": 2693,
@@ -194,7 +194,7 @@
       "2026-12-25": 135,
       "2026-12-26": 83,
       "2026-12-27": 86,
-      "2026-12-28": 167
+      "2026-12-28": 165
     }
   }
 ]
