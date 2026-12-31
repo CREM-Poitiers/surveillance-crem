@@ -12,7 +12,7 @@
     "uptimeYear": "99.11%",
     "time": 2444,
     "timeDay": 913,
-    "timeWeek": 1250,
+    "timeWeek": 1208,
     "timeMonth": 2444,
     "timeYear": 2444,
     "dailyMinutesDown": {
@@ -29,17 +29,17 @@
     "url": "https://www.tutorat.crem.fr",
     "icon": "https://icons.duckduckgo.com/ip3/www.tutorat.crem.fr.ico",
     "slug": "intranet-tutorat",
-    "status": "down",
-    "uptime": "95.79%",
-    "uptimeDay": "88.37%",
-    "uptimeWeek": "92.01%",
-    "uptimeMonth": "95.79%",
-    "uptimeYear": "95.79%",
-    "time": 1017,
-    "timeDay": 772,
-    "timeWeek": 887,
-    "timeMonth": 1017,
-    "timeYear": 1017,
+    "status": "up",
+    "uptime": "95.74%",
+    "uptimeDay": "86.66%",
+    "uptimeWeek": "91.77%",
+    "uptimeMonth": "95.74%",
+    "uptimeYear": "95.74%",
+    "time": 1022,
+    "timeDay": 846,
+    "timeWeek": 896,
+    "timeMonth": 1022,
+    "timeYear": 1022,
     "dailyMinutesDown": {
       "2026-12-02": 120,
       "2026-12-08": 84,
@@ -57,7 +57,7 @@
       "2026-12-27": 30,
       "2026-12-28": 167,
       "2026-12-30": 220,
-      "2026-12-31": 168
+      "2026-12-31": 193
     }
   },
   {
@@ -65,15 +65,15 @@
     "url": "https://schema.crem.fr",
     "icon": "https://icons.duckduckgo.com/ip3/schema.crem.fr.ico",
     "slug": "schema",
-    "status": "down",
-    "uptime": "95.74%",
-    "uptimeDay": "88.45%",
-    "uptimeWeek": "92.05%",
-    "uptimeMonth": "95.74%",
-    "uptimeYear": "95.74%",
+    "status": "up",
+    "uptime": "95.69%",
+    "uptimeDay": "86.73%",
+    "uptimeWeek": "91.80%",
+    "uptimeMonth": "95.69%",
+    "uptimeYear": "95.69%",
     "time": 545,
-    "timeDay": 439,
-    "timeWeek": 494,
+    "timeDay": 452,
+    "timeWeek": 490,
     "timeMonth": 545,
     "timeYear": 545,
     "dailyMinutesDown": {
@@ -93,7 +93,7 @@
       "2026-12-27": 29,
       "2026-12-28": 167,
       "2026-12-30": 219,
-      "2026-12-31": 166
+      "2026-12-31": 191
     }
   },
   {
@@ -101,15 +101,15 @@
     "url": "https://dessin.crem.fr",
     "icon": "https://icons.duckduckgo.com/ip3/dessin.crem.fr.ico",
     "slug": "dessin",
-    "status": "down",
-    "uptime": "95.83%",
-    "uptimeDay": "88.52%",
-    "uptimeWeek": "92.08%",
-    "uptimeMonth": "95.83%",
-    "uptimeYear": "95.83%",
+    "status": "up",
+    "uptime": "95.77%",
+    "uptimeDay": "86.79%",
+    "uptimeWeek": "91.84%",
+    "uptimeMonth": "95.77%",
+    "uptimeYear": "95.77%",
     "time": 508,
-    "timeDay": 443,
-    "timeWeek": 491,
+    "timeDay": 448,
+    "timeWeek": 490,
     "timeMonth": 508,
     "timeYear": 508,
     "dailyMinutesDown": {
@@ -129,7 +129,7 @@
       "2026-12-27": 29,
       "2026-12-28": 166,
       "2026-12-30": 218,
-      "2026-12-31": 165
+      "2026-12-31": 189
     }
   },
   {
@@ -137,17 +137,17 @@
     "url": "https://sondage.crem.fr",
     "icon": "https://icons.duckduckgo.com/ip3/sondage.crem.fr.ico",
     "slug": "sondage",
-    "status": "down",
-    "uptime": "95.85%",
-    "uptimeDay": "88.59%",
-    "uptimeWeek": "92.12%",
-    "uptimeMonth": "95.85%",
-    "uptimeYear": "95.85%",
-    "time": 886,
-    "timeDay": 717,
-    "timeWeek": 813,
-    "timeMonth": 886,
-    "timeYear": 886,
+    "status": "up",
+    "uptime": "95.79%",
+    "uptimeDay": "86.86%",
+    "uptimeWeek": "91.87%",
+    "uptimeMonth": "95.79%",
+    "uptimeYear": "95.79%",
+    "time": 885,
+    "timeDay": 722,
+    "timeWeek": 805,
+    "timeMonth": 885,
+    "timeYear": 885,
     "dailyMinutesDown": {
       "2026-12-02": 119,
       "2026-12-08": 84,
@@ -165,7 +165,7 @@
       "2026-12-27": 28,
       "2026-12-28": 166,
       "2026-12-30": 217,
-      "2026-12-31": 164
+      "2026-12-31": 189
     }
   },
   {
@@ -173,17 +173,17 @@
     "url": "https://boutique.crem.fr",
     "icon": "https://icons.duckduckgo.com/ip3/boutique.crem.fr.ico",
     "slug": "boutique",
-    "status": "down",
-    "uptime": "94.83%",
-    "uptimeDay": "88.53%",
-    "uptimeWeek": "91.54%",
-    "uptimeMonth": "94.83%",
-    "uptimeYear": "94.83%",
-    "time": 2468,
-    "timeDay": 1063,
-    "timeWeek": 1882,
-    "timeMonth": 2468,
-    "timeYear": 2468,
+    "status": "up",
+    "uptime": "94.78%",
+    "uptimeDay": "86.74%",
+    "uptimeWeek": "91.29%",
+    "uptimeMonth": "94.78%",
+    "uptimeYear": "94.78%",
+    "time": 2462,
+    "timeDay": 1104,
+    "timeWeek": 1879,
+    "timeMonth": 2462,
+    "timeYear": 2462,
     "dailyMinutesDown": {
       "2026-12-02": 119,
       "2026-12-04": 60,
@@ -205,7 +205,7 @@
       "2026-12-27": 86,
       "2026-12-28": 165,
       "2026-12-30": 217,
-      "2026-12-31": 166
+      "2026-12-31": 192
     }
   }
 ]
