@@ -1,7 +1,7 @@
 url: https://dessin.crem.fr
-status: up
-code: 200
-responseTime: 608
-lastUpdated: 2026-12-31T05:15:35.702Z
+status: down
+code: 503
+responseTime: 487
+lastUpdated: 2026-12-31T16:56:22.779Z
 startTime: 2026-12-02T06:21:22.801Z
 generator: Upptime <https://github.com/upptime/upptime>
