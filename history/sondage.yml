@@ -1,7 +1,7 @@
 url: https://sondage.crem.fr
-status: up
-code: 200
-responseTime: 877
-lastUpdated: 2026-12-31T17:35:40.837Z
+status: down
+code: 503
+responseTime: 482
+lastUpdated: 2026-12-31T21:31:12.740Z
 startTime: 2026-12-02T06:21:23.815Z
 generator: Upptime <https://github.com/upptime/upptime>
