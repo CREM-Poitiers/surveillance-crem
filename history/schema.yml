@@ -1,7 +1,7 @@
 url: https://schema.crem.fr
-status: up
-code: 200
-responseTime: 536
-lastUpdated: 2026-12-30T23:23:26.946Z
+status: down
+code: 503
+responseTime: 261
+lastUpdated: 2026-12-31T04:19:03.635Z
 startTime: 2026-12-02T06:21:06.666Z
 generator: Upptime <https://github.com/upptime/upptime>
